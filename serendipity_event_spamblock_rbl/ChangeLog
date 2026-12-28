@@ -1,3 +1,8 @@
+1.7:
+----
+ * Add an optional check for comments made through a VPN or Tor, with the VPNDetection API.
+   It's off by default and can moderate or reject them.
+
 1.6:
 ----
  * Set 'blog.bl.zonecheck.org,sbl-xbl.spamhaus.org' as default blacklists. 'list.blogspambl.com'
